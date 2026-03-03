@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Professor Job Application</title>
+</head>
+<body>
+
+    <h1>Professor Job Application</h1>
+
+    <form method="POST">
+
+        <p>
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" required>
+        </p>
+
+        <p>
+            <label for="role">Application Role:</label>
+            <select id="role" name="role">
+                <option value="assistant">Assistant Professor</option>
+                <option value="associate">Associate Professor</option>
+                <option value="lecturer">lecturer</option>
+            </select>
+        </p>
+
+        <p>
+            <label>
+                <input type="radio" name="experience" value="entry"> Entry
+            </label>
+            <label>
+                <input type="radio" name="experience" value="senior"> Senior
+            </label>
+        </p>
+
+        <p>
+            <label for="coverletter">Cover Letter:</label><br>
+            <textarea id="coverletter" name="coverletter" rows="5" cols="40"></textarea>
+        </p>
+
+        <p>
+            <button type="submit">Submit Application</button>
+        </p>
+
+    </form>
+
+</body>
+</html>
